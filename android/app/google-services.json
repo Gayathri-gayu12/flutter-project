@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "413261463476",
+    "firebase_url": "https://my-project-8b2bc-default-rtdb.firebaseio.com",
+    "project_id": "my-project-8b2bc",
+    "storage_bucket": "my-project-8b2bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413261463476:android:df9e06e200b0e78cce3ce1",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-Vh8x1_KRITDwtDvpYo8V1zw97s7js20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413261463476:android:f97068b9aed5b548ce3ce1",
+        "android_client_info": {
+          "package_name": "com.example.virtual_trial_room"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-Vh8x1_KRITDwtDvpYo8V1zw97s7js20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
